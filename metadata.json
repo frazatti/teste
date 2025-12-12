@@ -1,0 +1,5 @@
+{
+  "name": "Sentimento de Produtos por AI",
+  "description": "Dashboard de análise de sentimentos de produtos utilizando Gemini API para insights instantâneos.",
+  "requestFramePermissions": []
+}
